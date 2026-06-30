@@ -1,0 +1,21 @@
+{
+  "name": "factory-payments-demo",
+  "version": "1.0.0",
+  "description": "Payment system with multiple providers using Factory patterns",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "tsx",
+    "builder": "tsx src/builder/main.ts",
+    "prototype": "tsx src/prototype/main.ts",
+    "singleton": "tsx src/singleton/main.ts",
+    "dev": "tsx -w"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.1",
+    "tsx": "^4.22.4",
+    "typescript": "^5.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19"
+  }
+}
